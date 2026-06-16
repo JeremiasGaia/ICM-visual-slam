@@ -67,6 +67,18 @@ See the [LICENSE](LICENSE) file for full details, or visit https://www.gnu.org/l
 > This helps support open research and gives proper credit to the authors.
 
 ---
+## Disclaimer
+
+This repository is provided **as-is** for the benefit of the scientific community,
+as a companion to the associated publication. The authors make no guarantees regarding
+the correctness, completeness, or fitness of this code for any particular purpose.
+
+> ⚠️ **No maintenance or support is provided.** This repository will not be actively
+> maintained after its initial release. Issues and pull requests may not be reviewed
+> or addressed.
+
+Use of this code is entirely at your own risk. The authors accept no responsibility
+for any consequences arising from its use.
 
 ## Contact
 
@@ -75,3 +87,5 @@ For questions regarding this code, please contact the corresponding author:
 **Jeremias Gaia** — Instituto de Automática, Universidad Nacional de San Juan (UNSJ) – CONICET, Argentina.
 
 *For questions about the paper itself, refer to the published article at the DOI above.*
+
+
