@@ -67,6 +67,46 @@ See the [LICENSE](LICENSE) file for full details, or visit https://www.gnu.org/l
 > This helps support open research and gives proper credit to the authors.
 
 ---
+### Monocular Depth Estimation — MiDaS (OpenVINO)
+
+This project uses the **MiDaS** model for monocular depth estimation, specifically the
+**OpenVINO** variant (`openvino_midas_v21_small_256`) for efficient CPU-based inference.
+
+MiDaS is developed by Intel Labs and is distributed under the
+[MIT License](https://github.com/isl-org/MiDaS/blob/master/LICENSE),
+which is compatible with this project's GNU GPL v3.0 license.
+
+> ⚠️ **Note:** The MiDaS repository was archived by its maintainers in August 2025
+> and is no longer actively maintained. It remains available as a read-only reference.
+
+For MiDaS installation and model weights, please follow the instructions in the
+official repository:
+👉 **[https://github.com/isl-org/MiDaS](https://github.com/isl-org/MiDaS)**
+
+For the OpenVINO model specifically, download the weights:
+- [`openvino_midas_v21_small_256.xml`](https://github.com/isl-org/MiDaS/releases/download/v3_1/openvino_midas_v21_small_256.xml)
+- [`openvino_midas_v21_small_256.bin`](https://github.com/isl-org/MiDaS/releases/download/v3_1/openvino_midas_v21_small_256.bin)
+
+And install the OpenVINO runtime:
+
+```bash
+pip install openvino
+```
+
+If you use MiDaS as part of this project, please also cite the original work:
+
+```bibtex
+@ARTICLE{Ranftl2022,
+    author  = {Ren\'{e} Ranftl and Katrin Lasinger and David Hafner and Konrad Schindler and Vladlen Koltun},
+    title   = {Towards Robust Monocular Depth Estimation: Mixing Datasets for Zero-Shot Cross-Dataset Transfer},
+    journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+    year    = {2022},
+    volume  = {44},
+    number  = {3}
+}
+```
+
+---
 ## Disclaimer
 
 This repository is provided **as-is** for the benefit of the scientific community,
@@ -79,6 +119,7 @@ the correctness, completeness, or fitness of this code for any particular purpos
 
 Use of this code is entirely at your own risk. The authors accept no responsibility
 for any consequences arising from its use.
+---
 
 ## Contact
 
