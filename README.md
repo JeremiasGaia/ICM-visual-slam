@@ -1,6 +1,6 @@
 # ICM Visual SLAM — Fusing Direct and Indirect Visual Odometry
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Paper](https://img.shields.io/badge/Paper-MDPI%20WEVJ-blue)](https://doi.org/10.3390/wevj16090510)
 
 This repository contains the source code associated with the following publication:
@@ -22,6 +22,8 @@ Key features:
 - 6-DoF pose estimation and local/global map construction
 - Validated on the **TUM RGB-D** benchmark dataset and real-world indoor/outdoor environments
 - Tested on an **electric vehicle** platform
+
+---
 
 
 ## Citation
@@ -54,11 +56,15 @@ Gaia, J., Gimenez, J., Orosco, E., Rossomando, F., Soria, C., & Ulloa-Vásquez, 
 
 ## License
 
-This project is licensed under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license —
-consistent with the open-access license of the associated publication.
+This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
 
-You are free to use, adapt, and redistribute this code, provided that **appropriate credit is given**
-and a link to the license is included. See the [LICENSE](LICENSE) file for details.
+You are free to use, modify, and distribute this code, provided that any derivative work is also
+distributed under the **same GPL-3.0 license** and that the **source code is made publicly available**.
+See the [LICENSE](LICENSE) file for full details, or visit https://www.gnu.org/licenses/gpl-3.0.html.
+
+> **Academic use:** Although the GPL-3.0 does not formally require citation, if you use this code
+> in academic work, please cite the associated paper (see [Citation](#citation) section above).
+> This helps support open research and gives proper credit to the authors.
 
 ---
 
