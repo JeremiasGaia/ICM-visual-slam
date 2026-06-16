@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+
+# Modelos y pesos (archivos grandes)
+weights/*.pt
+weights/*.bin
+weights/*.xml
+
+# Outputs e inputs locales
+output/
+input/
