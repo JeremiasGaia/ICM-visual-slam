@@ -13,3 +13,8 @@ weights/*.xml
 # Outputs e inputs locales
 output/
 input/
+
+# Resultados de ejecución
+EstimationResults/
+*.prof
+StructureNoTexture.png

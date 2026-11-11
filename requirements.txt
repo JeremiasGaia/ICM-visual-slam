@@ -1,0 +1,25 @@
+# Developed in an Anaconda environment with Python 3.10 on Ubuntu 22.04 (see README, "Tested environment").
+# Lower bounds below are the versions installed in that environment.
+
+# Core numerics
+numpy>=2.2
+scipy>=1.15
+numba>=0.65
+scikit-learn>=1.7
+scikit-image>=0.25
+pytransform3d>=3.14
+
+# Vision / geometry / plotting
+opencv-contrib-python>=4.13
+imutils>=0.5.4
+open3d>=0.19
+matplotlib>=3.10
+
+# Monocular depth (MiDaS) -- required because the model is loaded at start-up
+torch>=1.13
+torchvision
+timm>=0.6.12
+openvino>=2024.0
+
+# Only for live capture / reading RealSense recordings (field tests)
+pyrealsense2>=2.58

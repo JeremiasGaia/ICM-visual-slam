@@ -1,0 +1,80 @@
+cff-version: 1.2.0
+message: "If you use this software or the method it implements, please cite the article below."
+title: "ICM Visual SLAM: Fusing Direct and Indirect Visual Odometry for SLAM"
+type: software
+authors:
+  - family-names: Gaia
+    given-names: Jeremias
+    email: jgaia@inaut.unsj.edu.ar
+    affiliation: "Instituto de Automática (INAUT), UNSJ-CONICET, Argentina"
+  - family-names: Gimenez
+    given-names: Javier
+    affiliation: "Instituto de Automática (INAUT), UNSJ-CONICET, Argentina"
+  - family-names: Orosco
+    given-names: Eugenio
+    affiliation: "Instituto de Automática (INAUT), UNSJ-CONICET, Argentina"
+  - family-names: Rossomando
+    given-names: Francisco
+    affiliation: "Instituto de Automática (INAUT), UNSJ-CONICET, Argentina"
+  - family-names: Soria
+    given-names: Carlos
+    affiliation: "Instituto de Automática (INAUT), UNSJ-CONICET, Argentina"
+  - family-names: Ulloa-Vásquez
+    given-names: Fernando
+    affiliation: "Universidad Tecnológica Metropolitana, Santiago, Chile"
+repository-code: "https://github.com/JeremiasGaia/ICM-visual-slam"
+license: MIT
+keywords:
+  - visual odometry
+  - SLAM
+  - sensor fusion
+  - Iterated Conditional Modes
+  - Markov random fields
+references:
+  - type: software
+    title: "MiDaS: Towards Robust Monocular Depth Estimation"
+    authors:
+      - name: "Intel Intelligent Systems Lab (isl-org)"
+    repository-code: "https://github.com/isl-org/MiDaS"
+    license: MIT
+    notes: "Source of the depth network code and of the pretrained weights used in this repository."
+  - type: article
+    title: "Towards Robust Monocular Depth Estimation: Mixing Datasets for Zero-Shot Cross-Dataset Transfer"
+    authors:
+      - family-names: Ranftl
+        given-names: René
+      - family-names: Lasinger
+        given-names: Katrin
+      - family-names: Hafner
+        given-names: David
+      - family-names: Schindler
+        given-names: Konrad
+      - family-names: Koltun
+        given-names: Vladlen
+    journal: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    volume: 44
+    issue: 3
+    year: 2022
+preferred-citation:
+  type: article
+  title: "Fusing Direct and Indirect Visual Odometry for SLAM: An ICM-Based Framework"
+  authors:
+    - family-names: Gaia
+      given-names: Jeremias
+    - family-names: Gimenez
+      given-names: Javier
+    - family-names: Orosco
+      given-names: Eugenio
+    - family-names: Rossomando
+      given-names: Francisco
+    - family-names: Soria
+      given-names: Carlos
+    - family-names: Ulloa-Vásquez
+      given-names: Fernando
+  journal: "World Electric Vehicle Journal"
+  volume: 16
+  issue: 9
+  start: 510
+  year: 2025
+  doi: "10.3390/wevj16090510"
+  url: "https://doi.org/10.3390/wevj16090510"

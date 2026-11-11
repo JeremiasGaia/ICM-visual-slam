@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2025 Jeremias Gaia, Javier Gimenez, Eugenio Orosco,
+Francisco Rossomando, Carlos Soria, Fernando Ulloa-Vásquez
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Citation request (not a condition of the license)
+
+This software accompanies the following article. If you use it in academic
+work, please cite:
+
+  Gaia, J.; Gimenez, J.; Orosco, E.; Rossomando, F.; Soria, C.;
+  Ulloa-Vásquez, F. Fusing Direct and Indirect Visual Odometry for SLAM:
+  An ICM-Based Framework. World Electr. Veh. J. 2025, 16, 510.
+  https://doi.org/10.3390/wevj16090510
+
+Third-party components included in this repository (midas/, tf/, mobile/,
+hubconf.py, utils.py) are distributed under their own licenses; see the
+README and the LICENSE files in the respective folders.
